@@ -1,0 +1,21 @@
+candidate_name,role,stage,recruiter,source,expected_salary,interview_date,status,client,region
+Alice Smith,Backend Developer,Offer,Sarah Jenkins,LinkedIn,85000,2026-04-15,Active,FinTech Corp,London
+Bob Jones,Data Analyst,Screening,James Thorne,Job Board,45000,,Active,Retail Solutions,Manchester
+Charlie Davis,Frontend Engineer,Technical,Sarah Jenkins,Referral,,2026-04-18,Active,FinTech Corp,London
+Diana Prince,DevOps Engineer,Final,Sarah Jenkins,LinkedIn,95000,2026-04-21,Active,CloudGen,London
+Evan Wright,IT Support,Screening,James Thorne,Website,30000,,Rejected,Retail Solutions,Manchester
+Fiona Gallagher,Data Engineer,Offer,Sarah Jenkins,LinkedIn,88000,2026-04-12,Accepted,FinTech Corp,London
+George Costanza,Sales Exec,1st Interview,James Thorne,Job Board,55000,2026-04-20,Active,SellMore Ltd,Birmingham
+Hannah Abbott,Backend Developer,Technical,Sarah Jenkins,Agency,75000,2026-04-22,Active,CloudGen,London
+Ian Malcolm,Tech Lead,Final,Sarah Jenkins,Referral,110000,2026-04-25,Active,FinTech Corp,London
+Julia Stiles,Operations Manager,1st Interview,James Thorne,LinkedIn,60000,2026-04-19,Active,SellMore Ltd,Birmingham
+Kevin Bacon,Network Admin,Screening,James Thorne,Job Board,,,Active,Retail Solutions,Manchester
+Laura Dern,Cloud Architect,Offer,Sarah Jenkins,LinkedIn,105000,2026-04-10,Offer Rejected,CloudGen,London
+Mike Ross,Junior Developer,Technical,Sarah Jenkins,Website,35000,2026-04-21,Active,FinTech Corp,London
+Nina Simone,QA Tester,1st Interview,James Thorne,Referral,40000,2026-04-23,Active,Retail Solutions,Manchester
+Oscar Isaac,Product Manager,Final,Sarah Jenkins,LinkedIn,90000,2026-04-20,Active,CloudGen,London
+Paula Abdul,HR Business Partner,Screening,James Thorne,Agency,65000,,Ghosted,SellMore Ltd,Birmingham
+Quentin Tarantino,Video Editor,Technical,Sarah Jenkins,Website,,2026-04-17,Active,CreativeMinds,London
+Rachel Green,Fashion Buyer,Offer,James Thorne,LinkedIn,70000,2026-04-14,Active,Retail Solutions,Manchester
+Steve Rogers,Security Consultant,1st Interview,Sarah Jenkins,Referral,85000,2026-04-24,Active,CloudGen,London
+Tina Turner,Frontend Engineer,Screening,James Thorne,Job Board,50000,,Active,FinTech Corp,London

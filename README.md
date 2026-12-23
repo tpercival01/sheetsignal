@@ -43,7 +43,7 @@ It is intentionally:
 ## ▶️ Running Locally
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/tpercival01/sheetsignal.git
 cd sheetsignal
 
 python -m venv .venv
@@ -55,10 +55,10 @@ streamlit run app.py
 ```
 ---
 
-## 📌 Notes
+## Limitations
 
 This is not a full SaaS product.
-It is a demonstration of how spreadsheet-based workflows can be turned into automated tools.
+It is a demonstration of how spreadsheet-based workflows can be turned into automated tools. Automated observations and quality scores require human interpretation; use non-sensitive sample data for demonstrations.
 
 ## 🧠 Future Improvements
 - Smarter chart selection
